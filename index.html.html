@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>UMBER — specialty coffee</title>
+<meta name="description" content="UMBER — кофейня specialty-кофе: зёрна своей обжарки, авторские напитки и тёплая атмосфера.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0b0907;--cd:#15110e;--ln:#2a2119;--tx:#f3ebe0;--mu:#a89a89;--ac:#dba368;--ac2:#b9772f;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--tx);font:400 16px/1.6 "DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:hidden;background-image:radial-gradient(ellipse at 50% -10%,#2a1a0d 0,transparent 55%)}
+h1,h2,h3{font-family:"Playfair Display",Georgia,serif;font-weight:500;margin:0;line-height:1.1}
+a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--ac);outline-offset:3px}
+.w{max-width:1100px;margin:0 auto;padding:0 20px}
+section{padding:72px 0}
+.ey{font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--mu)}
+h2{font-size:clamp(30px,6vw,46px);margin:10px 0 14px}
+.lead{color:var(--mu);max-width:520px;margin:0 0 28px}
+header{position:fixed;top:env(safe-area-inset-top,0px);left:0;right:0;z-index:50;padding:10px 12px}
+.bar{max-width:1100px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 18px;border-radius:99px;border:1px solid #ffffff14;background:#0b0907b3;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);transition:background .3s,border-color .3s}
+.bar.s{background:#0b0907f0;border-color:var(--ln)}
+.lg{font-family:"Playfair Display",Georgia,serif;letter-spacing:.3em;font-size:14px;text-decoration:none}
+nav{display:flex;gap:4px}nav a{font-size:11px;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;color:var(--mu);padding:8px 8px;transition:color .2s}nav a:hover{color:var(--tx)}
+.hero{padding-top:128px;min-height:100svh}
+h1{font-size:clamp(42px,10vw,84px);letter-spacing:-.01em}h1 em{color:var(--ac);font-style:normal;display:block}
+.hero p{color:var(--mu);font-size:18px;max-width:440px;margin:20px 0 28px}
+.cta{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 28px;border-radius:99px;border:0;font-weight:700;font-size:13px;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;color:#25160a;background:linear-gradient(180deg,#f0c48f,#c98a46);box-shadow:0 10px 30px #c98a4640,inset 0 1px 0 #fff6;transition:transform .25s,box-shadow .25s}
+.btn:hover{transform:translateY(-3px);box-shadow:0 16px 40px #c98a4670,inset 0 1px 0 #fff6}.btn:active{transform:translateY(0)}
+.lk{color:var(--mu);font-size:14px;text-decoration:none;border-bottom:1px solid var(--ln);padding:4px 0}.lk:hover{color:var(--tx)}
+.hg{display:grid;grid-template-columns:1.1fr 1fr;gap:20px;align-items:center}
+.stage{position:relative;perspective:900px;touch-action:pan-y;margin:24px auto 0;width:min(100%,380px);user-select:none;-webkit-user-select:none;cursor:grab}
+.stage::before{content:"";position:absolute;inset:6% 0;background:radial-gradient(circle,#dba36866,transparent 62%);filter:blur(14px)}
+.cup{position:relative;transform-style:preserve-3d;transition:transform .25s ease-out}
+.bob{animation:bob 6s ease-in-out infinite}.bob svg{display:block;width:100%;filter:drop-shadow(0 30px 30px #000b)}
+@keyframes bob{50%{transform:translateY(-12px)}}
+.bn{position:absolute;width:32px;left:var(--x);top:var(--y);animation:fl 5s ease-in-out var(--d) infinite;z-index:2;filter:drop-shadow(0 6px 6px #000a)}
+@keyframes fl{50%{transform:translateY(-16px) rotate(24deg)}}
+#c3{display:block;width:100%;aspect-ratio:1/1.05;touch-action:pan-y;position:relative;z-index:1;cursor:grab}
+.stage .cup,.stage .bn{display:none}.stage.fb .cup,.stage.fb .bn{display:block}.stage.fb #c3{display:none}
+.hint{text-align:center;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--mu);margin-top:10px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
+.ch{border:1px solid var(--ln);background:var(--cd);color:var(--mu);border-radius:99px;min-height:40px;padding:0 18px;transition:.2s}.ch.on{background:var(--tx);color:#1a1008;border-color:var(--tx)}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;max-width:760px}
+.dc{background:linear-gradient(180deg,#1b1511,var(--cd));border:1px solid var(--ln);border-radius:20px;padding:12px;display:flex;flex-direction:column;gap:6px;transition:transform .3s,border-color .3s,box-shadow .3s}
+.dc:hover{transform:translateY(-5px);border-color:#4a3828;box-shadow:0 18px 40px #000a}
+.dr{aspect-ratio:1.2;border-radius:14px;background-color:#21170f;background-size:cover;background-position:center;position:relative;overflow:hidden}.dr::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,#120c08a8)}
+.dc h3{font-size:19px;margin-top:6px}.dc p{margin:0;color:var(--mu);font-size:13px;line-height:1.45;flex:1}
+.pr{display:flex;align-items:center;justify-content:space-between;margin-top:6px;font-weight:700}
+.add{width:40px;height:40px;border-radius:50%;border:1px solid var(--ac);background:transparent;color:var(--ac);font-size:22px;line-height:1;transition:.2s}.add:hover{background:var(--ac);color:#1a1008}
+.pal{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.pc{border:1px solid var(--ln);border-radius:20px;padding:20px;background:var(--cd)}
+.sw{display:block;width:100%;height:auto;aspect-ratio:2/1;border-radius:14px;margin-bottom:14px}.photo-swatch{background-size:cover;background-position:center;box-shadow:inset 0 0 0 1px #ffffff18}.pc h3{font-size:22px}.pc p{color:var(--mu);margin:6px 0 0;font-size:14px}
+.st{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:26px 0;border-top:1px solid var(--ln);border-bottom:1px solid var(--ln);padding:22px 0}
+.st b{display:block;font-family:"Playfair Display",Georgia,serif;font-size:clamp(28px,6vw,40px);font-weight:500;color:var(--ac)}.st span{color:var(--mu);font-size:13px}
+.sig{border:1px solid var(--ln);border-radius:24px;padding:28px 22px;background:radial-gradient(ellipse at 100% 0,#3a2412,transparent 60%),var(--cd)}
+.tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}.tags span{border:1px solid var(--ln);border-radius:99px;padding:6px 14px;font-size:13px;color:var(--mu)}
+.vs{border-radius:24px;padding:30px 22px;background:linear-gradient(160deg,#2a1b10,#120d09);border:1px solid var(--ln)}
+.vs p{margin:6px 0;color:var(--mu)}.vs .cta{margin-top:18px}
+footer{border-top:1px solid var(--ln);padding:28px 0 36px;color:var(--mu);font-size:13px}
+.rv{opacity:0;transform:translateY(24px);transition:opacity .8s,transform .8s}.rv.in{opacity:1;transform:none}
+#ob{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));max-width:520px;margin:0 auto;z-index:60;display:none;align-items:center;justify-content:space-between;gap:12px;padding:10px 10px 10px 22px;border-radius:99px;background:#1b1511f2;border:1px solid #4a3828;backdrop-filter:blur(12px);box-shadow:0 14px 40px #000c}
+.ov{position:fixed;inset:0;z-index:80;background:#000b;display:none;align-items:flex-end;justify-content:center}.ov.on{display:flex}
+.sh{width:min(520px,100%);background:var(--cd);border:1px solid var(--ln);border-radius:24px 24px 0 0;padding:22px 20px calc(22px + env(safe-area-inset-bottom,0px));animation:up .35s both}
+@keyframes up{from{transform:translateY(40px);opacity:0}}
+.li{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid var(--ln)}.li span{flex:1}.li button{width:36px;height:36px;border-radius:50%;border:1px solid var(--ln);background:transparent}
+.tt{display:flex;justify-content:space-between;font-weight:700;font-size:18px;margin:16px 0}
+#to{position:fixed;left:50%;bottom:calc(84px + env(safe-area-inset-bottom,0px));transform:translate(-50%,20px);background:var(--tx);color:#1a1008;padding:10px 20px;border-radius:99px;font-size:14px;font-weight:700;opacity:0;transition:.3s;z-index:90;pointer-events:none;white-space:nowrap}#to.on{opacity:1;transform:translate(-50%,0)}
+@media(max-width:760px){.hg{grid-template-columns:1fr}.hero{padding-top:110px}nav a{padding:8px 5px;font-size:10px;letter-spacing:.1em}.lg{letter-spacing:.2em}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style></head>
+<body>
+<header><div class="bar" id="bar"><a class="lg" href="#top">UMBER</a><nav aria-label="Меню"><a href="#top">Главная</a><a href="#menu">Меню</a><a href="#taste">Вкусы</a><a href="#about">О нас</a></nav></div></header>
+<main id="top">
+<section class="hero"><div class="w hg">
+<div><div class="ey">Specialty coffee · since 2024</div>
+<h1>Кофе, который<em>хочется растянуть.</em></h1>
+<p>Обжариваем зёрна сами, варим медленно и подаём тепло. Как дома, только вкуснее.</p>
+<div class="cta"><a class="btn" href="#menu">Смотреть меню</a><a class="lk" href="#taste">Наши вкусы ↗</a></div></div>
+<div><div class="stage" id="stage" aria-label="Стакан кофе: потяните, чтобы повернуть"><canvas id="c3" role="img" aria-label="3D-стакан кофе, потяните, чтобы повернуть"></canvas>
+<svg class="bn" style="--x:4%;--y:22%;--d:0s" viewBox="0 0 24 16" aria-hidden="true"><ellipse cx="12" cy="8" rx="11" ry="7" fill="#4a2a14"/><path d="M3 9c6-4 12-4 18-2" stroke="#1b0f07" stroke-width="1.6" fill="none"/></svg>
+<svg class="bn" style="--x:84%;--y:34%;--d:1.2s" viewBox="0 0 24 16" aria-hidden="true"><ellipse cx="12" cy="8" rx="11" ry="7" fill="#5a3418"/><path d="M3 9c6-4 12-4 18-2" stroke="#1b0f07" stroke-width="1.6" fill="none"/></svg>
+<svg class="bn" style="--x:72%;--y:70%;--d:2.1s;width:26px" viewBox="0 0 24 16" aria-hidden="true"><ellipse cx="12" cy="8" rx="11" ry="7" fill="#4a2a14"/><path d="M3 9c6-4 12-4 18-2" stroke="#1b0f07" stroke-width="1.6" fill="none"/></svg>
+<svg class="bn" style="--x:8%;--y:68%;--d:3s;width:28px" viewBox="0 0 24 16" aria-hidden="true"><ellipse cx="12" cy="8" rx="11" ry="7" fill="#5a3418"/><path d="M3 9c6-4 12-4 18-2" stroke="#1b0f07" stroke-width="1.6" fill="none"/></svg>
+<div class="cup" id="cup"><div class="bob"><svg viewBox="0 0 220 300" aria-hidden="true"><defs>
+<linearGradient id="cb" x1="0" x2="1"><stop offset="0" stop-color="#d9d0c3"/><stop offset=".45" stop-color="#fbf6ee"/><stop offset="1" stop-color="#cfc4b4"/></linearGradient>
+<linearGradient id="sl" x1="0" x2="1"><stop offset="0" stop-color="#b9772f"/><stop offset=".5" stop-color="#e8a95b"/><stop offset="1" stop-color="#a86a28"/></linearGradient>
+<linearGradient id="ld" x1="0" x2="1"><stop offset="0" stop-color="#1a1411"/><stop offset=".5" stop-color="#3a2d25"/><stop offset="1" stop-color="#150f0c"/></linearGradient></defs>
+<ellipse cx="110" cy="288" rx="62" ry="8" fill="#000" opacity=".5"/>
+<rect x="100" y="8" width="10" height="38" rx="4" fill="#efe9df" transform="rotate(8 105 30)"/>
+<path d="M44 78 176 78 160 276Q110 290 60 276Z" fill="url(#cb)"/>
+<path d="M50 146 170 146 164 222Q110 234 56 222Z" fill="url(#sl)"/>
+<text x="110" y="188" text-anchor="middle" font-family="Georgia,serif" font-size="22" fill="#2a1a0c" letter-spacing="4">UMBER</text>
+<rect x="38" y="54" width="144" height="28" rx="8" fill="url(#ld)"/><rect x="46" y="42" width="128" height="16" rx="8" fill="url(#ld)"/></svg></div></div></div>
+<div class="hint">Потяни или нажми — вращай</div></div>
+</div></section>
+
+<section id="menu"><div class="w rv"><div class="ey">Our menu</div><h2>Любимые напитки</h2>
+<p class="lead">Классика и авторские рецепты. Нажмите «+», чтобы собрать заказ.</p>
+<div class="chips" id="chips"><button class="ch on" data-f="all">Все</button><button class="ch" data-f="hot">Горячие</button><button class="ch" data-f="cold">Холодные</button></div>
+<div class="grid" id="grid"></div></div></section>
+
+<section id="taste"><div class="w rv"><div class="ey">Discover your notes</div><h2>Палитра вкусов.</h2>
+<p class="lead">У каждого зерна свой характер. Выбирайте то, что подходит вашему настроению.</p>
+<div class="pal">
+<div class="pc"><div class="sw photo-swatch" role="img" aria-label="Шоколад и орех" style="background-image:url('https://images.unsplash.com/photo-1511381939415-e44015466834?auto=format&fit=crop&w=1000&q=85')"></div><h3>Шоколад и орех</h3><p>Мягкая сладость и плотное тело. Для спокойного утра.</p></div>
+<div class="pc"><div class="sw photo-swatch" role="img" aria-label="Карамель" style="background-image:url('https://images.unsplash.com/photo-1481391319762-47dff72954d9?auto=format&fit=crop&w=1000&q=85')"></div><h3>Карамель</h3><p>Тёплый, округлый вкус с ноткой жжёного сахара.</p></div>
+<div class="pc"><div class="sw photo-swatch" role="img" aria-label="Цитрус" style="background-image:url('https://images.unsplash.com/photo-1547514701-42782101795e?auto=format&fit=crop&w=1000&q=85')"></div><h3>Цитрус</h3><p>Яркая кислинка и лёгкое послевкусие. Бодрит.</p></div>
+<div class="pc"><div class="sw photo-swatch" role="img" aria-label="Ягоды" style="background-image:url('https://images.unsplash.com/photo-1490474418585-ba9bad8fd0ea?auto=format&fit=crop&w=1000&q=85')"></div><h3>Ягоды</h3><p>Сочные фруктовые ноты, как в хорошем чае.</p></div></div></div></section>
+
+<section id="about"><div class="w rv"><div class="ey">Our philosophy</div><h2>Создаём моменты.</h2>
+<p class="lead">UMBER — место для разговоров, работы и тишины. Мы верим, что хороший кофе не торопят.</p>
+<div class="st"><div><b>100%</b><span>внимания к зерну</span></div><div><b>60 сек</b><span>до первого вдоха</span></div><div><b>∞</b><span>вкусовых открытий</span></div></div>
+<div class="sig"><div class="ey">Signature experience</div><h2 style="font-size:clamp(26px,5vw,38px)">Остановись. Вдохни. Попробуй.</h2>
+<p class="lead" style="margin:0">Каждый напиток готовится вручную: от помола до последнего штриха на пенке.</p>
+<div class="tags"><span>Fresh roasted</span><span>Hand crafted</span><span>Slow moments</span></div></div></div></section>
+
+<section id="visit"><div class="w rv"><div class="vs"><div class="ey">Come by</div><h2>Кофе ждёт вас.</h2>
+<p>ул. Примерная, 1 (демо-адрес)</p><p>Ежедневно 08:00–23:00</p>
+<div class="cta"><a class="btn" href="https://t.me/Yamaikaaaaaaaaa" target="_blank" rel="noopener">Написать в Telegram</a><a class="lk" data-tg="Здравствуйте! Хочу забронировать столик." href="https://t.me/Yamaikaaaaaaaaa" target="_blank" rel="noopener">Забронировать столик ↗</a></div></div></div></section>
+</main>
+<footer><div class="w">© UMBER Coffee · Демо-сайт, меню и цены вымышлены · <a href="https://t.me/Yamaikaaaaaaaaa" target="_blank" rel="noopener">Telegram</a></div></footer>
+
+<div id="ob"><div><b id="obt"></b></div><button class="btn" id="obb">Заказ</button></div>
+<div class="ov" id="ov" role="dialog" aria-modal="true" aria-label="Ваш заказ"><div class="sh"><h3>Ваш заказ</h3><div id="ol"></div><div class="tt"><span>Итого</span><span id="ot"></span></div><div style="display:flex;gap:10px"><a class="btn" id="ok" style="flex:1" href="https://t.me/Yamaikaaaaaaaaa" target="_blank" rel="noopener">Оформить в Telegram</a><button class="btn" id="cl" style="background:transparent;color:var(--tx);border:1px solid var(--ln);box-shadow:none">Закрыть</button></div></div></div>
+<div id="to" role="status"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+const TG='Yamaikaaaaaaaaa';
+const $=s=>document.querySelector(s);
+const D=[
+{n:'Эспрессо',d:'Плотный, с шоколадной горчинкой.',p:190,t:'hot',a:'#3a2012',b:'#6b3d1c',img:'https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=85'},
+{n:'Флэт уайт',d:'Двойной шот и шёлковое молоко.',p:260,t:'hot',a:'#8a5a33',b:'#c9a077',img:'https://images.unsplash.com/photo-1570968915860-54d5c301fa9f?auto=format&fit=crop&w=900&q=85'},
+{n:'Раф солёная карамель',d:'Сливочный, с каплей морской соли.',p:310,t:'hot',a:'#a8743c',b:'#e3be8a',img:'https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=900&q=85'},
+{n:'Мокка',d:'Эспрессо, какао и молочная пенка.',p:280,t:'hot',a:'#4a2a18',b:'#7d4a2c',img:'https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=85'},
+{n:'Айс латте',d:'Холодное молоко, лёд и эспрессо.',p:290,t:'cold',a:'#b79264',b:'#ead9bf',img:'https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=900&q=85'},
+{n:'Колд брю',d:'Настаивается 16 часов, мягкий и яркий.',p:300,t:'cold',a:'#2c1a10',b:'#5a3620',img:'https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=900&q=85'},
+{n:'Эспрессо-тоник',d:'Цитрусовая свежесть и пузырьки.',p:280,t:'cold',a:'#a8863a',b:'#e6cf8e',img:'https://images.unsplash.com/photo-1498804103079-a6351b050096?auto=format&fit=crop&w=900&q=85'}];
+let cart={},f='all';
+const rub=n=>n.toLocaleString('ru-RU')+' ₽';
+function toast(t){const e=$('#to');e.textContent=t;e.classList.add('on');clearTimeout(toast.t);toast.t=setTimeout(()=>e.classList.remove('on'),1800)}
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.08});
+const watch=()=>document.querySelectorAll('.rv:not(.in)').forEach(e=>io.observe(e));
+function grid(){$('#grid').innerHTML=D.map((x,i)=>(f=='all'||x.t==f)?'<article class="dc"><div class="dr" style="background-image:url(&quot;'+x.img+'&quot;)"></div><h3>'+x.n+'</h3><p>'+x.d+'</p><div class="pr"><span>'+rub(x.p)+'</span><button class="add" data-i="'+i+'" aria-label="Добавить: '+x.n+'">+</button></div></article>':'').join('')}
+function bar(){const e=Object.entries(cart),n=e.reduce((a,[,q])=>a+q,0),s=e.reduce((a,[i,q])=>a+D[i].p*q,0);
+$('#ob').style.display=n?'flex':'none';$('#obt').textContent=n+' шт. · '+rub(s);$('#ot').textContent=rub(s);$('#ok').href='https://t.me/'+TG+'?text='+encodeURIComponent('Здравствуйте! Хочу заказать:\n'+e.map(([i,q])=>D[i].n+' × '+q).join('\n')+'\nИтого: '+rub(s));
+$('#ol').innerHTML=e.map(([i,q])=>'<div class="li"><span>'+D[i].n+' × '+q+'</span><b>'+rub(D[i].p*q)+'</b><button data-r="'+i+'" aria-label="Убрать: '+D[i].n+'">×</button></div>').join('');if(!n)$('#ov').classList.remove('on')}
+document.addEventListener('click',e=>{const t=e.target.closest('button');if(!t)return;
+if(t.dataset.f){f=t.dataset.f;document.querySelectorAll('.ch').forEach(c=>c.classList.toggle('on',c===t));grid()}
+else if(t.dataset.i){cart[t.dataset.i]=(cart[t.dataset.i]||0)+1;bar();toast('Добавлено: '+D[t.dataset.i].n)}
+else if(t.dataset.r){if(--cart[t.dataset.r]<1)delete cart[t.dataset.r];bar()}});
+$('#obb').onclick=()=>$('#ov').classList.add('on');$('#cl').onclick=()=>$('#ov').classList.remove('on');
+$('#ov').addEventListener('click',e=>{if(e.target.id=='ov')e.target.classList.remove('on')});
+addEventListener('keydown',e=>{if(e.key=='Escape')$('#ov').classList.remove('on')});
+$('#ok').onclick=()=>{setTimeout(()=>{cart={};bar();$('#ov').classList.remove('on')},400)};
+/* 3D-наклон стакана */
+const st=$('#stage'),cup=$('#cup');let drag=0;
+const tilt=(x,y)=>{const r=st.getBoundingClientRect(),px=(x-r.left)/r.width-.5,py=(y-r.top)/r.height-.5;cup.style.transform='rotateY('+px*60+'deg) rotateX('+-py*26+'deg)'};
+st.addEventListener('pointermove',e=>{if(e.pointerType=='mouse'||drag)tilt(e.clientX,e.clientY)});
+st.addEventListener('pointerdown',e=>{drag=1;tilt(e.clientX,e.clientY)});
+st.addEventListener('pointerleave',()=>{if(!drag)cup.style.transform=''});
+addEventListener('pointerup',()=>{drag=0;cup.style.transform=''});addEventListener('pointercancel',()=>{drag=0;cup.style.transform=''});
+addEventListener('scroll',()=>$('#bar').classList.toggle('s',scrollY>20),{passive:true});
+document.querySelectorAll('[data-tg]').forEach(a=>a.href='https://t.me/'+TG+'?text='+encodeURIComponent(a.dataset.tg));
+/* настоящий 3D-стакан (three.js) */
+(function(){const fb=()=>$('#stage').classList.add('fb');if(!window.THREE)return fb();
+const T=THREE,cv=$('#c3');let r;try{r=new T.WebGLRenderer({canvas:cv,alpha:true,antialias:true})}catch(e){return fb()}
+const sc=new T.Scene(),cam=new T.PerspectiveCamera(32,1,.1,50);cam.position.set(0,.5,9);cam.lookAt(0,.4,0);
+sc.add(new T.AmbientLight(0xffe6c8,.75));const dl=new T.DirectionalLight(0xffffff,1.1);dl.position.set(3,5,6);sc.add(dl);const rl=new T.PointLight(0xdba368,1.6,25);rl.position.set(-5,2,-3);sc.add(rl);
+const g=new T.Group();sc.add(g);const M=(c,o)=>new T.MeshStandardMaterial(Object.assign({color:c,roughness:.6},o||{}));
+g.add(new T.Mesh(new T.LatheGeometry([[.001,-1.4],[.62,-1.4],[.64,-1.35],[.86,1],[.87,1.04]].map(p=>new T.Vector2(p[0],p[1])),56),M(0xf6efe4,{side:T.DoubleSide})));
+const cn=document.createElement('canvas');cn.width=1024;cn.height=256;const x=cn.getContext('2d'),gr=x.createLinearGradient(0,0,0,256);gr.addColorStop(0,'#eab066');gr.addColorStop(1,'#b9772f');x.fillStyle=gr;x.fillRect(0,0,1024,256);x.fillStyle='#2a1a0c';x.textAlign='center';x.textBaseline='middle';x.font='600 70px Georgia,serif';x.fillText('U M B E R',256,112);x.font='500 22px Georgia,serif';x.fillText('S P E C I A L T Y   C O F F E E',256,180);
+const sl=new T.Mesh(new T.CylinderGeometry(.806,.713,1,64,1,true),new T.MeshStandardMaterial({map:new T.CanvasTexture(cn),roughness:.7}));sl.position.y=-.2;g.add(sl);
+const dk=M(0x2b1e17,{roughness:.45}),rim=new T.Mesh(new T.CylinderGeometry(.94,.9,.16,64),dk),tp=new T.Mesh(new T.CylinderGeometry(.8,.92,.14,64),dk),sw=new T.Mesh(new T.CylinderGeometry(.05,.05,1.3,12),M(0xf1ebe0));rim.position.y=1.1;tp.position.y=1.24;sw.position.set(.22,1.85,0);sw.rotation.z=-.1;g.add(rim,tp,sw);
+const c2=document.createElement('canvas');c2.width=c2.height=128;const x2=c2.getContext('2d'),rg=x2.createRadialGradient(64,64,4,64,64,62);rg.addColorStop(0,'rgba(0,0,0,.65)');rg.addColorStop(1,'rgba(0,0,0,0)');x2.fillStyle=rg;x2.fillRect(0,0,128,128);
+const sh=new T.Mesh(new T.PlaneGeometry(3.6,3.6),new T.MeshBasicMaterial({map:new T.CanvasTexture(c2),transparent:true,depthWrite:false}));sh.rotation.x=-Math.PI/2;sh.position.y=-1.42;sc.add(sh);
+const bm=M(0x4a2a14,{roughness:.45}),dm=M(0x160c06),bs=[],R=[1.6,1.9,1.5,1.8,1.7],Y=[-.2,.9,1.7,.3,1.2],S=[.5,-.6,.7,-.45,.55],P=[0,1.3,2.6,3.9,5.2];
+for(let i=0;i<5;i++){const b=new T.Group(),c=new T.Mesh(new T.SphereGeometry(1,12,8),dm);b.add(new T.Mesh(new T.SphereGeometry(1,16,12),bm));c.scale.set(.95,.06,.25);c.position.y=.97;b.add(c);b.scale.set(.27,.17,.18);sc.add(b);bs.push(b)}
+g.rotation.y=-Math.PI/2;let vy=.01,dr=0,lx=0,tx=0,t=0,k=0,vis=1;
+cv.addEventListener('pointerdown',e=>{dr=1;lx=e.clientX;vy=0;try{cv.setPointerCapture(e.pointerId)}catch(_){}});
+cv.addEventListener('pointermove',e=>{if(!dr)return;const dx=e.clientX-lx;lx=e.clientX;vy=dx*.012;g.rotation.y+=vy});
+const up=()=>dr=0;cv.addEventListener('pointerup',up);cv.addEventListener('pointercancel',up);
+cv.addEventListener('pointerenter',e=>{if(e.pointerType=='mouse')tx=.12});cv.addEventListener('pointerleave',()=>tx=0);
+function size(){const w=cv.clientWidth,h=cv.clientHeight;if(!w||!h)return;r.setPixelRatio(Math.min(devicePixelRatio,2));r.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix()}
+size();addEventListener('resize',size);new IntersectionObserver(e=>vis=e[0].isIntersecting).observe(cv);
+function loop(){requestAnimationFrame(loop);if(!vis)return;t+=.016;k=Math.min(1,k+.035);g.scale.setScalar(1-Math.pow(1-k,3));
+if(!dr){g.rotation.y+=vy;vy*=.95;if(Math.abs(vy)<.004)vy=.006}
+g.rotation.x+=(tx-g.rotation.x)*.08;g.position.y=Math.sin(t*1.2)*.06;
+bs.forEach((b,i)=>{const a=t*S[i]+P[i];b.position.set(Math.cos(a)*R[i],Y[i]+Math.sin(t*1.3+P[i])*.15,Math.sin(a)*R[i]*.7);b.rotation.x+=.01;b.rotation.z+=.012});
+r.render(sc,cam)}loop()})();
+grid();bar();watch();
+</script></body></html>
